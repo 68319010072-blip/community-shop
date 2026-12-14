@@ -1,0 +1,451 @@
+
+/* =====================================
+   ระบบเว็บไซต์ร้านค้าตะกร้าสานออนไลน์
+   COMMUNITY BASKET SHOP
+===================================== */
+
+/* ===== ตั้งค่าพื้นฐาน ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, sans-serif;
+    background: #f8f5ec;
+    color: #443522;
+    line-height: 1.6;
+}
+
+/* ===== ส่วนหัวเว็บไซต์ ===== */
+
+.site-header {
+    background: #526b3d;
+    color: #fff;
+    padding: 18px max(4%, calc((100% - 1180px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.site-header nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== พื้นที่เนื้อหา ===== */
+
+.container {
+    max-width: 1180px;
+    margin: 30px auto;
+    padding: 0 18px;
+    min-height: 55vh;
+}
+
+/* ===== หน้าแรก ===== */
+
+.hero {
+    position: relative;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 45, 22, 0.78),
+            rgba(30, 45, 22, 0.35)
+        ),
+        url('images/community-weaving.jpg')
+        center center / cover no-repeat;
+
+    min-height: 460px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;
+    padding: 50px;
+    border-radius: 18px;
+    overflow: hidden;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 7px 16px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 36px;
+    line-height: 1.5;
+    margin: 0 0 15px;
+}
+
+.hero p {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #e3bd78;
+    color: #3d492c;
+    padding: 13px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #f0d39b;
+    transform: translateY(-2px);
+}
+
+/* ===== หัวข้อสินค้า ===== */
+
+.section-title {
+    text-align: center;
+    color: #526b3d;
+    margin: 25px 0;
+}
+
+/* ===== ตารางแสดงสินค้า ===== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
+    gap: 22px;
+}
+
+/* ===== กล่องสินค้า ===== */
+
+.card,
+.panel {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+/* ===== รูปสินค้าทุกใบให้เท่ากัน ===== */
+
+.card img {
+    width: 100%;
+    height: 175px;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    background: #eee;
+}
+
+/* ===== จัดการ์ดสินค้า ===== */
+
+.grid .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-body {
+    padding: 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    color: #526b3d;
+    margin: 0 0 8px;
+}
+
+/* ===== ราคาสินค้า ===== */
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a45b24;
+    margin: 12px 0;
+}
+
+/* ===== ปุ่มต่าง ๆ ===== */
+
+.btn,
+button {
+    display: inline-block;
+    background: #526b3d;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 16px;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+.btn:hover,
+button:hover {
+    background: #384b29;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.btn-light {
+    background: #e7ddc8;
+    color: #40552f;
+}
+
+/* ===== แบบฟอร์ม ===== */
+
+.form-control {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cfc8b8;
+    border-radius: 8px;
+    margin: 5px 0 14px;
+    font: inherit;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+/* ===== กล่องข้อมูล ===== */
+
+.panel {
+    padding: 22px;
+    margin: 18px 0;
+}
+
+/* ===== ตารางข้อมูล ===== */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th,
+td {
+    padding: 11px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #e7ddc8;
+    color: #40552f;
+}
+
+/* ===== ข้อความแจ้งเตือน ===== */
+
+.notice {
+    padding: 13px 16px;
+    background: #edf4e8;
+    border-left: 4px solid #526b3d;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+.error {
+    padding: 13px 16px;
+    background: #fff0ef;
+    color: #a22;
+    border-left: 4px solid #c44;
+    border-radius: 7px;
+    margin: 15px 0;
+}
+
+/* ===== ข้อความทั่วไป ===== */
+
+.muted {
+    color: #777;
+}
+
+/* ===== จัดเรียงแถว ===== */
+
+.row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.row > * {
+    flex: 1;
+}
+
+/* ===== จำนวนสินค้า ===== */
+
+.qty {
+    width: 75px;
+}
+
+/* ===== ปุ่มจัดการ ===== */
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* ===== สถานะสินค้าและคำสั่งซื้อ ===== */
+
+.status {
+    display: inline-block;
+    padding: 4px 9px;
+    background: #edf4e8;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* ===== รูปขนาดเล็ก ===== */
+
+.small-img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ===== ส่วนท้ายเว็บไซต์ ===== */
+
+.footer {
+    background: #526b3d;
+    color: #fff;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* ===== รองรับโทรศัพท์มือถือ ===== */
+
+@media (max-width: 650px) {
+
+    .site-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .site-header nav {
+        justify-content: center;
+    }
+
+    .container {
+        margin: 18px auto;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(145px, 1fr)
+        );
+        gap: 12px;
+    }
+
+    .card img {
+        height: 175px;
+    }
+
+    .card-body {
+        padding: 12px;
+    }
+
+}
+
+/* จัดรูปสินค้าให้ตรงและขนาดเท่ากัน */
+.grid .card > img {
+    width: 100% !important;
+    height: 200px !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    display: block;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+/* ===== จัดภาพหน้าแรก index.php ===== */
+
+.hero {
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+}
+
+/* จัดตำแหน่งรูปภาพสินค้าในหน้าแรก */
+.hero img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    object-position: center center;
+    margin: auto;
+}
+
+/* จัดภาพให้เหมาะกับมือถือ */
+@media (max-width: 650px) {
+    .hero {
+        background-position: center center !important;
+    }
+
+    .hero img {
+        height: 250px;
+    }
+}
